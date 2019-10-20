@@ -1,6 +1,7 @@
 Welcome to the LIS 60 wiki!
 
 ORGANIZATION OF INFORMATION
+
 A. Course Catalogue Description
 1. Course number: LIS 60
 2. Course Title: Organization of Information
@@ -21,35 +22,31 @@ Upon completion of the course, students must be able to:
 ● Recognize the various standards and tools for information organization.
 ● Describe the relevant vocabularies for information organization.
 D. Course Outline
-Lecture Topics No. of
-Hours
-I. Introduction to the Organization of Information
+Lecture Topics No. of Hours
+I. Introduction to the Organization of Information.              3.0
 A. The Nature of Information and the Need to
 Organize Information
-B. Organization of Information in Various Settings
+B. Organization of Information in Various Settings 
 1. Libraries
 2. Archives
-3.0
 3. Museums
 C. The History and Development of Information
 Organization
 1. Ancient Times
 2. Middle Ages
 3. Modern Period
-II. Information Retrieval Tools
+II. Information Retrieval Tools.       1.5
 A. Catalogs
 B. Bibliographies
 C. Indexes
 D. Search Engines
-1.5
-III. Overview of Metadata
+III. Overview of Metadata.     1.5
 A. Descriptive Metadata
 B. Administrative Metadata
 C. Structural Metadata
 D. Preservation Metadata
 E. Meta-metadata
-1.5
-IV. Description of Information Resources
+IV. Description of Information Resources.    10.5 
 A. Bibliographic Elements
 B. International Standard Bibliographic Description
 (ISBD)
@@ -60,29 +57,25 @@ E. Resource Description and Access (RDA)
 F. Dublin Core (DC)
 G. General International Standard Archival Description
 (ISAD(G))
-10.5
-V. Midterm Examination 1.5
-VI. Access and Authority Control
+V. Midterm Examination.    1.5
+VI. Access and Authority Control.    4.5
 A. Providing Access to Bibliographic Records
 B. Principles of Authority Work
 1. Functional Requirements for Authority Data (FRAD)
 2. Functional Requirements for Subject Authority Data
 (FRSAD)
 C. Authority Records
-4.5
-VII. Subject Analysis
+VII. Subject Analysis.    1.5
 A. Concept of Aboutness
 B. Approaches to Subject Analysis
-1.5
-VII. Vocabulary Control
+VII. Vocabulary Control.    6.0
 A. Concepts of Vocabulary Control
 B. Subject Headings
 1. Library of Congress Subject Headings (LCSH)
 2. Sears List of Subject Headings
 C. Subject Thesauri
 D. Ontologies
-6.0
-IX. Classification
+IX. Classification.    7.5
 A. Principles of Classification
 B. Types of Classification
 C. Classification Schemes
@@ -90,20 +83,17 @@ C. Classification Schemes
 2. Library of Congress Classification
 3. Universal Decimal Classification
 4. Colon Classification
-7.5
-X. Encoding Bibliographic Records
+X. Encoding Bibliographic Records.    9.0
 A. Machine-Readable Cataloging (MARC)
 B. Standard Generalized Markup Language (SGML)
 C. Extensive Markup Language (XML)
 D. BIBFRAME
 E. Encoded Archival Description (EAD)
-9.0
 XI. Final Examination 1.5
 E. Course Coverage
-We
-ek
-C
-O
+
+
+Week.                                CO
 TOPIC ESSENTIAL/
 KEY QUESTIONS
 Suggested
@@ -194,8 +184,7 @@ Discussion
 Reporting
 Assignm
 ent
-Recitatio
-n
+Recitation
 Quiz
 3-6 IV. Description of
 Information Resources
@@ -227,8 +216,7 @@ Discussion
 Reporting
 Assignm
 ent
-Recitatio
-n
+Recitation
 Quiz
 E. Resource Description
 and Access (RDA)
@@ -263,8 +251,7 @@ Discussion
 Reporting
 Assignm
 ent
-Recitatio
-n
+Recitation
 Quiz
 9 VII. Subject Analysis
 A. Concept of
@@ -279,8 +266,7 @@ Discussion
 Reporting
 Assignm
 ent
-Recitatio
-n
+Recitation
 Quiz
 9-1
 1
@@ -305,8 +291,7 @@ Discussion
 Reporting
 Assignm
 ent
-Recitatio
-n
+Recitation
 Quiz
 2. Sears List of Subject
 Headings
@@ -330,22 +315,16 @@ Classification
 4. Colon Classification
 ● What is the need to classify
 things?
-● What is subject
-classification?
-● What are the principles of
-classification?
-● What are the types of
-classification schemes?
+● What is the subject classification?
+● What are the principles of classification?
+● What are the types of classification schemes?
 Lecture
 Discussion
 Reporting
-Assignm
-ent
-Recitatio
-n
+Assignment
+Recitation
 Quiz
-14-
-16
+14-16
 X. Encoding
 Bibliographic Records
 A. Machine-Readable
@@ -358,21 +337,14 @@ Language (XML)
 D. BIBFRAME
 E. Encoded Archival
 Description (EAD)
-● Why the need to encode
-bibliographic records?
-● What are the existing
-standards in encoding
-bibliographic records?
-● How are bibliographic
-descriptions encoded in the
-record?
+● Why the need to encode bibliographic records?
+● What are the existing standards in encoding bibliographic records?
+● How are bibliographic descriptions encoded in the record?
 Lecture
 Discussion
 Reporting
-Assignm
-ent
-Recitatio
-n
+Assignment
+Recitation
 Quiz
 17 Final Examination
 F. Course Requirements
@@ -381,9 +353,9 @@ Class Participation20%
 Midterm Examination25%
 Final Examination25%
 Total100%
-G. REFERENCES:
-1. Abbas, J. (2010). Structures for organizing knowledge: exploring taxonomies, ontologies, and
-other schema. (1st Ed). New York: Neal-Schuman Publishers, 2010. 249 pp
+
+**G. REFERENCES:**
+1. Abbas, J. (2010). Structures for organizing knowledge: exploring taxonomies, ontologies, and other schema. (1st Ed). New York: Neal-Schuman Publishers, 2010. 249 pp
 2. Caplan, P. (2003). Metadata fundamentals for all librarians. Chicago: ALA.
 3. Chowdhury, G. G., & Chowdhury, S. (2007). Organizing information: From the shelf to the web.
 London: Facet.
