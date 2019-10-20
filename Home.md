@@ -10,18 +10,21 @@ A. Course Catalogue Description
 5. Semester Offered: 1st and 2nd Semester
 6. Course Credit: 3
 7. Number of Hours:3 hours per week
-B. Course Goals:
+
+**B. Course Goals:**
 1. Introduce the principles, theories, and concepts in information organization.
 2. Explain the importance of information organization in the access and retrieval of
 information resources.
 3. Discuss the various standards, tools, and vocabularies for information organization.
-C. Course Outcomes (CO)
+
+**C. Course Outcomes (CO)**
 Upon completion of the course, students must be able to:
 ● Explain the principles and importance of information organization.
 ● Analyze the theoretical concepts in information organization.
 ● Recognize the various standards and tools for information organization.
 ● Describe the relevant vocabularies for information organization.
-D. Course Outline
+
+**D. Course Outline**
 Lecture Topics No. of Hours
 I. Introduction to the Organization of Information.              3.0
 A. The Nature of Information and the Need to
@@ -101,8 +104,7 @@ Teaching
 and
 Learning
 Activities
-Suggeste
-d
+Suggested
 Assessm
 ent Tools
 1-2 I. Introduction to the
